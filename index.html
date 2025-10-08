@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hello Store | Camisetas Premium 240g</title>
+  <meta name="description" content="Hello Store – Camisetas cristãs premium 100% algodão 240g. Edição limitada, pronta entrega. Encomende agora pelo WhatsApp." />
+  <meta name="author" content="Hello Store" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Hello Store | Camisetas Premium 240g" />
+  <meta property="og:description" content="Camisetas cristãs premium 240g. Edição limitada, pronta entrega. Encomende no WhatsApp." />
+  <meta property="og:image" content="logo.png" />
+  <meta property="og:url" content="https://seuusuario.github.io/" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="logo.png" type="image/png" />
+
+  <style>
+    :root{
+      --bg:#000000;          /* fundo */
+      --card:#121214;        /* cartões */
+      --text:#ffffff;        /* texto principal */
+      --muted:#bdbdbd;       /* texto secundário */
+      --brand:#ff008c;       /* rosa */
+      --brand-2:#f9ed00;     /* amarelo */
+      --accent:#8c5ae8;      /* lilás */
+      --alt:#00a4e8;         /* azul */
+      --radius:18px;
+      --shadow:0 10px 30px rgba(0,0,0,.25);
+      --max:1100px;
+    }
+
+    *{box-sizing:border-box}
+    html,body{margin:0; padding:0; background:var(--bg); color:var(--text); font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif; scroll-behavior:smooth;}
+    a{color:inherit; text-decoration:none}
+    img{max-width:100%; display:block}
+    .container{max-width:var(--max); margin:0 auto; padding:0 20px}
+
+    header{position:sticky; top:0; backdrop-filter:blur(10px); background:rgba(0,0,0,.7); border-bottom:1px solid rgba(255,255,255,.1)}
+    .nav{display:flex; align-items:center; justify-content:space-between; height:70px}
+    .brand{display:flex; align-items:center; gap:10px; font-weight:700}
+    .brand img{width:40px; height:40px; border-radius:50%}
+    .menu{display:flex; gap:20px}
+    .cta{background:var(--brand); color:#fff; padding:10px 18px; border-radius:30px; font-weight:600; box-shadow:var(--shadow)}
+
+    .hero{padding:80px 0; display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:30px}
+    .hero-text h1{font-size:clamp(30px,5vw,50px); line-height:1.1; margin:0 0 10px}
+    .hero-text p{color:var(--muted); font-size:18px; max-width:480px}
+    .hero-actions{margin-top:20px; display:flex; gap:12px}
+    .btn{padding:12px 18px; border-radius:12px; border:none; font-weight:600; cursor:pointer}
+    .btn-primary{background:var(--brand); color:white}
+    .btn-secondary{background:var(--accent); color:white}
+
+    section{padding:60px 0}
+    h2{font-size:clamp(24px,4vw,36px); margin-bottom:10px}
+    p.section-sub{color:var(--muted)}
+
+    .grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:20px; margin-top:20px}
+    .card{background:var(--card); border-radius:var(--radius); padding:18px; box-shadow:var(--shadow)}
+    .card img{border-radius:var(--radius)}
+
+    footer{border-top:1px solid rgba(255,255,255,.1); padding:30px 0; color:var(--muted); text-align:center}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <img src="logo.png" alt="Logo Hello Store" />
+        <span>Hello Store</span>
+      </div>
+      <nav class="menu">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#diferenciais">Diferenciais</a>
+        <a href="#contato">Contato</a>
+        <a class="cta" href="https://wa.me/5521999999999?text=Oi%20Hello%20Store!%20Quero%20fazer%20um%20pedido." target="_blank">Comprar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="hero">
+    <div class="container hero-text">
+      <h1>Estilo, Fé e Qualidade Premium</h1>
+      <p>Camisetas cristãs 240g com caimento impecável e cores vibrantes — inspiradas pela fé, criadas com amor.</p>
+      <div class="hero-actions">
+        <a href="https://wa.me/5521999999999?text=Oi%20Hello%20Store!" class="btn btn-primary" target="_blank">Comprar agora</a>
+        <a href="#catalogo" class="btn btn-secondary">Ver catálogo</a>
+      </div>
+    </div>
+    <img src="logo.png" alt="Hello Store Logo" />
+  </main>
+
+  <section id="catalogo">
+    <div class="container">
+      <h2>Catálogo</h2>
+      <p class="section-sub">Nossas camisetas premium 240g com design moderno e cristão.</p>
+      <div class="grid">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1520975661595-6453be3f7070?q=80&w=600" alt="Camiseta Bege" />
+          <h3>Camiseta Bege Premium</h3>
+          <p>100% algodão 240g — conforto e estilo.</p>
+          <a href="https://wa.me/5521999999999?text=Quero%20a%20Camiseta%20Bege%20Premium" target="_blank" class="btn btn-primary">Pedir</a>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=600" alt="Camiseta Preta" />
+          <h3>Camiseta Preta Premium</h3>
+          <p>Minimalista, elegante e durável.</p>
+          <a href="https://wa.me/5521999999999?text=Quero%20a%20Camiseta%20Preta%20Premium" target="_blank" class="btn btn-primary">Pedir</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="diferenciais">
+    <div class="container">
+      <h2>Por que escolher a Hello Store</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Malha 240g Premium</h3>
+          <p>Toque suave, conforto extremo e durabilidade.</p>
+        </div>
+        <div class="card">
+          <h3>Design Cristão Moderno</h3>
+          <p>Mensagens de fé e propósito em estilo contemporâneo.</p>
+        </div>
+        <div class="card">
+          <h3>Feito no Brasil</h3>
+          <p>Produção nacional com qualidade e responsabilidade.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <div class="container">
+      <h2>Fale Conosco</h2>
+      <p class="section-sub">Entre em contato pelo WhatsApp ou Instagram.</p>
+      <div class="grid">
+        <div class="card">
+          <strong>WhatsApp</strong>
+          <p><a href="https://wa.me/5521999999999" target="_blank">Clique aqui</a></p>
+          <strong>Instagram</strong>
+          <p><a href="https://instagram.com/seuinstagram" target="_blank">@seuinstagram</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      © <span id="year"></span> Hello Store — Todos os direitos reservados.
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
